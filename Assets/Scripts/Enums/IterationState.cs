@@ -1,0 +1,22 @@
+public enum IteractionState
+{
+    Idle,
+    SearchingForTargetPosition,
+    CorrectingAgentPosition,
+    ReadyToNavigate,
+    NavigatingToTarget,
+    ReadyToAlign,
+    AligningToTarget,
+    AlignFinished,
+    ReadyToTake,
+    TakingObject,
+    TakeFinished,
+    ReadyToHold,
+    HoldingObject,
+    HoldFinished,
+    ReadyToRelease,
+    ReleasingObject,
+    ReleaseFinished,
+    Complete,
+    Failed,
+}

@@ -1,0 +1,129 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!319 &31900000
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: avatar-mask
+  m_Mask: 00000000000000000000000000000000000000000100000001000000010000000100000000000000000000000100000001000000
+  m_Elements:
+  - m_Path: 
+    m_Weight: 1
+  - m_Path: SMPLX-female
+    m_Weight: 1
+  - m_Path: SMPLX-female/root
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/left_hip
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/left_hip/left_knee
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/left_hip/left_knee/left_ankle
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/left_hip/left_knee/left_ankle/left_foot
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/right_hip
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/right_hip/right_knee
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/right_hip/right_knee/right_ankle
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/right_hip/right_knee/right_ankle/right_foot
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/left_collar
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/left_collar/left_shoulder
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/left_collar/left_shoulder/left_elbow
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/left_collar/left_shoulder/left_elbow/left_wrist
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/left_collar/left_shoulder/left_elbow/left_wrist/left_index1
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/left_collar/left_shoulder/left_elbow/left_wrist/left_index1/left_index2
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/left_collar/left_shoulder/left_elbow/left_wrist/left_index1/left_index2/left_index3
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/left_collar/left_shoulder/left_elbow/left_wrist/left_middle1
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/left_collar/left_shoulder/left_elbow/left_wrist/left_middle1/left_middle2
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/left_collar/left_shoulder/left_elbow/left_wrist/left_middle1/left_middle2/left_middle3
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/left_collar/left_shoulder/left_elbow/left_wrist/left_pinky1
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/left_collar/left_shoulder/left_elbow/left_wrist/left_pinky1/left_pinky2
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/left_collar/left_shoulder/left_elbow/left_wrist/left_pinky1/left_pinky2/left_pinky3
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/left_collar/left_shoulder/left_elbow/left_wrist/left_ring1
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/left_collar/left_shoulder/left_elbow/left_wrist/left_ring1/left_ring2
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/left_collar/left_shoulder/left_elbow/left_wrist/left_ring1/left_ring2/left_ring3
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/left_collar/left_shoulder/left_elbow/left_wrist/left_thumb1
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/left_collar/left_shoulder/left_elbow/left_wrist/left_thumb1/left_thumb2
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/left_collar/left_shoulder/left_elbow/left_wrist/left_thumb1/left_thumb2/left_thumb3
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/neck
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/neck/head
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/neck/head/jaw
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/neck/head/left_eye_smplhf
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/neck/head/right_eye_smplhf
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/right_collar
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/right_collar/right_shoulder
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/right_collar/right_shoulder/right_elbow
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/right_collar/right_shoulder/right_elbow/right_wrist
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/right_collar/right_shoulder/right_elbow/right_wrist/right_index1
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/right_collar/right_shoulder/right_elbow/right_wrist/right_index1/right_index2
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/right_collar/right_shoulder/right_elbow/right_wrist/right_index1/right_index2/right_index3
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/right_collar/right_shoulder/right_elbow/right_wrist/right_middle1
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/right_collar/right_shoulder/right_elbow/right_wrist/right_middle1/right_middle2
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/right_collar/right_shoulder/right_elbow/right_wrist/right_middle1/right_middle2/right_middle3
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/right_collar/right_shoulder/right_elbow/right_wrist/right_pinky1
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/right_collar/right_shoulder/right_elbow/right_wrist/right_pinky1/right_pinky2
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/right_collar/right_shoulder/right_elbow/right_wrist/right_pinky1/right_pinky2/right_pinky3
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/right_collar/right_shoulder/right_elbow/right_wrist/right_ring1
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/right_collar/right_shoulder/right_elbow/right_wrist/right_ring1/right_ring2
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/right_collar/right_shoulder/right_elbow/right_wrist/right_ring1/right_ring2/right_ring3
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/right_collar/right_shoulder/right_elbow/right_wrist/right_thumb1
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/right_collar/right_shoulder/right_elbow/right_wrist/right_thumb1/right_thumb2
+    m_Weight: 1
+  - m_Path: SMPLX-female/root/pelvis/spine1/spine2/spine3/right_collar/right_shoulder/right_elbow/right_wrist/right_thumb1/right_thumb2/right_thumb3
+    m_Weight: 1
+  - m_Path: SMPLX-mesh-female
+    m_Weight: 1

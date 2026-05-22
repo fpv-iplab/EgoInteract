@@ -1,0 +1,132 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37a7d6f1a40c45a2981a6291f0d03337, type: 3}
+  m_Name: RightHandKeypoints
+  m_EditorClassIdentifier: 
+  templateID: 11d426cf-1c67-46c9-81f7-e36a53c3cbb9
+  templateName: 
+  jointTexture: {fileID: 0}
+  occludedJointTexture: {fileID: 0}
+  occludedJointColor: {r: 0, g: 0, b: 0, a: 1}
+  skeletonTexture: {fileID: 0}
+  keypoints:
+  - label: right_wrist
+    associateToRig: 1
+    rigLabel: 18
+    color: {r: 0.75290823, g: 0.36912334, b: 0.025872255, a: 1}
+    selfOcclusionDistance: 0
+  - label: right_index1
+    associateToRig: 1
+    rigLabel: 42
+    color: {r: 0.33437026, g: 0.7542735, b: 0.99439186, a: 1}
+    selfOcclusionDistance: 0
+  - label: right_index2
+    associateToRig: 1
+    rigLabel: 43
+    color: {r: 0.9004096, g: 0.39995414, b: 0.42857373, a: 1}
+    selfOcclusionDistance: 0
+  - label: right_index3
+    associateToRig: 1
+    rigLabel: 42
+    color: {r: 0.1380976, g: 0.1555043, b: 0.6792659, a: 1}
+    selfOcclusionDistance: 0
+  - label: right_index_tip
+    associateToRig: 0
+    rigLabel: 41
+    color: {r: 0.75669366, g: 0.39374638, b: 0.8068073, a: 1}
+    selfOcclusionDistance: 0
+  - label: right_middle1
+    associateToRig: 1
+    rigLabel: 45
+    color: {r: 0.79714453, g: 0.75822365, b: 0.32522014, a: 1}
+    selfOcclusionDistance: 0
+  - label: right_middle2
+    associateToRig: 1
+    rigLabel: 46
+    color: {r: 0.85536504, g: 0.17058778, b: 0.6732059, a: 1}
+    selfOcclusionDistance: 0
+  - label: right_middle3
+    associateToRig: 1
+    rigLabel: 45
+    color: {r: 0.6523318, g: 0.5793544, b: 0.19207478, a: 1}
+    selfOcclusionDistance: 0
+  - label: right_pinky1
+    associateToRig: 1
+    rigLabel: 51
+    color: {r: 0.44507277, g: 0.59697425, b: 0.0730605, a: 1}
+    selfOcclusionDistance: 0
+  - label: right_pinky2
+    associateToRig: 1
+    rigLabel: 52
+    color: {r: 0.8628149, g: 0.08104656, b: 0.005562274, a: 1}
+    selfOcclusionDistance: 0
+  - label: right_pinky3
+    associateToRig: 1
+    rigLabel: 51
+    color: {r: 0.45390555, g: 0.05762365, b: 0.6984278, a: 1}
+    selfOcclusionDistance: 0
+  - label: right_ring1
+    associateToRig: 1
+    rigLabel: 33
+    color: {r: 0.24119401, g: 0.6066902, b: 0.7068634, a: 1}
+    selfOcclusionDistance: 0
+  - label: right_ring2
+    associateToRig: 1
+    rigLabel: 49
+    color: {r: 0.17309646, g: 0.05661192, b: 0.88115793, a: 1}
+    selfOcclusionDistance: 0
+  - label: right_ring3
+    associateToRig: 1
+    rigLabel: 50
+    color: {r: 0.23519833, g: 0.56304556, b: 0.86842144, a: 1}
+    selfOcclusionDistance: 0
+  - label: right_thumb1
+    associateToRig: 1
+    rigLabel: 39
+    color: {r: 0.9645633, g: 0.10715444, b: 0.16502473, a: 1}
+    selfOcclusionDistance: 0
+  - label: right_thumb2
+    associateToRig: 1
+    rigLabel: 40
+    color: {r: 0.91746813, g: 0.9831036, b: 0.46026176, a: 1}
+    selfOcclusionDistance: 0
+  - label: right_thumb3
+    associateToRig: 1
+    rigLabel: 41
+    color: {r: 0.75321007, g: 0.58271265, b: 0.29120377, a: 1}
+    selfOcclusionDistance: 0
+  - label: right_index_tip
+    associateToRig: 1
+    rigLabel: 41
+    color: {r: 0.6170103, g: 0.058271766, b: 0.35574424, a: 1}
+    selfOcclusionDistance: 0
+  - label: right_middle_tip
+    associateToRig: 1
+    rigLabel: 41
+    color: {r: 0.8632171, g: 0.56023365, b: 0.19994912, a: 1}
+    selfOcclusionDistance: 0
+  - label: right_pinky_tip
+    associateToRig: 1
+    rigLabel: 41
+    color: {r: 0.8251711, g: 0.18144864, b: 0.76846933, a: 1}
+    selfOcclusionDistance: 0
+  - label: right_ring_tip
+    associateToRig: 1
+    rigLabel: 41
+    color: {r: 0.5214223, g: 0.14104943, b: 0.26001427, a: 1}
+    selfOcclusionDistance: 0
+  - label: right_thumb_tip
+    associateToRig: 1
+    rigLabel: 41
+    color: {r: 0.36363083, g: 0.8655926, b: 0.09699331, a: 1}
+    selfOcclusionDistance: 0
+  skeleton: []

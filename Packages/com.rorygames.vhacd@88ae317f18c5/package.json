@@ -1,0 +1,9 @@
+{
+  "name": "com.rorygames.vhacd",
+  "version": "0.5.0",
+  "displayName": "V-HACD - Complex Colliders",
+  "description": "Adds \"Complex Colliders\" components, which implement the VHACD algorithm. This provides significantly more accurate convex mesh colliders.",
+  "unity": "2020.3",
+  "unityRelease": "19f1",
+  "_fingerprint": "88ae317f18c5036ff4e62e515492b4f302163814"
+}
