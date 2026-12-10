@@ -172,7 +172,12 @@
       "abstract": "Collecting large-scale egocentric video datasets with dense spatial and temporal annotations is costly, slow, and often constrained by environmental biases, privacy constraints, and limited coverage of interaction patterns. While synthetic data has shown strong potential in several vision domains, its use for egocentric perception remains relatively underexplored, especially for tasks requiring temporally coherent human-object interactions. In this work, we introduce EgoInteract, a controllable simulator for egocentric video generation designed to model fine-grained egocentric interactions and their temporal dynamics. The simulator enables precise control over camera, human body and hand motion, object manipulation, and scene composition across diverse environments. Building on this framework, we generate a synthetic egocentric video dataset with dense spatial and temporal annotations for temporal action segmentation, next-active object detection, interaction anticipation, and hand-object interaction detection. We evaluate models trained with simulated data on multiple real-world egocentric benchmarks spanning diverse environments, object categories, and interaction patterns. Results show consistent improvements over strong baselines across tasks and datasets, demonstrating the effectiveness and transferability of our simulation-based approach.",
       "citation": "@unpublished{leonardi2026egointeract,\n  title={EgoInteract: Synthetic Egocentric Videos Generation for Interaction Understanding and Anticipation},\n  author={Leonardi, Rosario and Ragusa, Francesco and Materia, Daniele and Passanisi, Alessandro and Fort, James and Engel, Jakob and Farinella, Giovanni Maria},\n  note={Under Review},\n  year={2026}\n}",
       "isAccessibleForFree": true,
-      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "mentions": {
+        "@type": "Dataset",
+        "name": "EgoInteract",
+        "license": "https://creativecommons.org/licenses/by-nc/4.0/"
+      },
       "mainEntity": {
         "@type": "WebPage",
         "@id": "https://github.com/fpv-iplab/EgoInteract"
@@ -276,7 +281,8 @@
                     target="_blank">Daniele Materia</a><sup>1</sup>
                 </span>
                 <span class="author-block">
-                  <a href="" target="_blank">Alessandro Passanisi</a><sup>1</sup>
+                  <a href="https://scholar.google.com/citations?user=4EN6qQYAAAAJ&hl=it" target="_blank">Alessandro
+                    Passanisi</a><sup>1</sup>
                 </span>
                 <span class="author-block">
                   <a href="https://www.linkedin.com/in/jamesfort4/" target="_blank">James Fort</a><sup>3</sup>
@@ -542,6 +548,16 @@
     </section>
     <!--End BibTex citation -->
 
+    <section class="section hero" aria-labelledby="license-heading">
+      <div class="container is-max-desktop has-text-centered">
+        <h2 class="title is-3" id="license-heading">License</h2>
+        <p>The EgoInteract dataset is licensed under the
+          <a href="https://creativecommons.org/licenses/by-nc/4.0/" style="text-decoration: underline;">
+            Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)</a>.
+        </p>
+      </div>
+    </section>
+
     <!-- Paper Acknowledgments -->
     <section class="section hero">
       <div class="container is-max-desktop">
@@ -554,17 +570,19 @@
                 Research at University of Catania has been supported by Meta, Next Vision, and by the project Future
                 Artificial Intelligence Research (FAIR) – PNRR MUR Cod. PE0000013 - CUP: E63C22001940006.
             </div>
-            
+
             <!-- Inizio blocco loghi affiancati -->
             <div class="columns is-vcentered is-centered" style="margin-top: 2rem;">
               <div class="column is-narrow">
-                <img src="static/images/loghi/UniCT-Logo-Nero.png" alt="University of Catania" style="height: 100px; width: auto;">
+                <img src="static/images/loghi/UniCT-Logo-Nero.png" alt="University of Catania"
+                  style="height: 100px; width: auto;">
               </div>
               <div class="column is-narrow">
                 <img src="static/images/loghi/meta.png" alt="Meta" style="height: 100px; width: auto;">
               </div>
               <div class="column is-narrow">
-                <img src="static/images/loghi/next_vision_logo.png" alt="Next Vision" style="height: 100px; width: auto;">
+                <img src="static/images/loghi/next_vision_logo.png" alt="Next Vision"
+                  style="height: 100px; width: auto;">
               </div>
               <div class="column is-narrow">
                 <img src="static/images/loghi/iplablogo.jpg" alt="iplab" style="height: 100px; width: auto;">
